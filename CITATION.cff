@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+type: software
+title: "Hotspot-Guided Antibody Design"
+authors:
+  - name: "Bio-bbhe"
+date-released: 2026-11-25
+url: "https://github.com/Bio-bbhe/hotspot-antibody-design"
+repository-code: "https://github.com/Bio-bbhe/hotspot-antibody-design"

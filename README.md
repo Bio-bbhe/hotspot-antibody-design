@@ -109,3 +109,8 @@ python -m unittest discover -s tests -v
 - [AbMPNN weights and reference](https://doi.org/10.5281/zenodo.8164693)
 - [AbNumber](https://github.com/prihoda/AbNumber) and [ANARCII](https://github.com/oxpig/ANARCII)
 - [Companion hotspot-guided miniprotein design release](https://github.com/Bio-bbhe/hotspot-miniprotein-design)
+
+## Citation
+
+To cite this software, use **Cite this repository** in the GitHub sidebar to copy
+the APA or BibTeX citation, or see [CITATION.cff](CITATION.cff).
