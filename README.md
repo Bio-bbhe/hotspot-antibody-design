@@ -1,5 +1,7 @@
 # Hotspot-Guided Antibody Design
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **Design VHHs and scFvs around a chosen epitope.** The workflow orients scaffold
 CDRs toward the target patch and checks both target and paratope contacts
 after co-folding. Active learning prioritizes candidates for evaluation,
@@ -114,3 +116,9 @@ python -m unittest discover -s tests -v
 
 To cite this software, use **Cite this repository** in the GitHub sidebar to copy
 the APA or BibTeX citation, or see [CITATION.cff](CITATION.cff).
+
+## License
+
+Original work by Bio-bbhe is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+This source-available license excludes Anthropic and the other parties defined in Section 2.
+Third-party code, model weights, and data retain their [original terms](THIRD_PARTY.md).
